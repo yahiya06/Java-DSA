@@ -24,9 +24,7 @@ public class Leetcode1209 {
         StringBuilder ans = new StringBuilder();
 
         for (int[] pair : stack) {
-            for (int i = 0; i < pair[1]; i++) {
-                ans.append((char) pair[0]);
-            }
+            ans.append(String.valueOf((char) pair[0]).repeat(Math.max(0, pair[1])));
         }
 
         return ans.toString();
@@ -63,3 +61,4 @@ public class Leetcode1209 {
 //         return ans.toString();
 //     }
 // }
+
